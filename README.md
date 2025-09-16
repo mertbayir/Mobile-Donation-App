@@ -1,6 +1,6 @@
-# Bağış App
+# Patika Mobil Bağış Uygulaması
 
-Bağış App, modern ve şık bir arayüze sahip, Expo/React Native ile geliştirilmiş bir mobil uygulamadır. Kullanıcıların bağış işlemlerini kolayca takip edebilmesi ve yönetebilmesi için tasarlanmıştır.
+Patika Mobil Bağış Uygulaması, modern ve şık bir arayüze sahip, Expo/React Native ile geliştirilmiş bir mobil uygulamadır. Kullanıcıların bağış işlemlerini kolayca takip edebilmesi ve yönetebilmesi için tasarlanmıştır.
 
 ## Kullanılan Teknolojiler
 
